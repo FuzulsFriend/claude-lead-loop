@@ -198,6 +198,7 @@ For a single small change, do not use it. The overhead is not worth it.
 | [`skill/assets/`](skill/assets/) | Templates: board, ledger, decisions, builder rules, brief, handoff, merge queue, scribe brief, tick prompt. |
 | [`skill/references/research.md`](skill/references/research.md) | How Anthropic, Karpathy, Carlini, Willison, Cursor and others run long agent work, with what each source did and did not verify. |
 | [`skill/references/FIELD-NOTES.md`](skill/references/FIELD-NOTES.md) | What went wrong in real use, and the rule each failure produced. |
+| [`skill/references/LESSONS.md`](skill/references/LESSONS.md) | The lessons log: lessons from real runs are folded into the skill every 3 lines and before a compaction or handover. |
 | [`skill/references/successor-handover.md`](skill/references/successor-handover.md) | How a session starts its own successor through a one-time scheduled task. |
 | [`examples/`](examples/) | A runnable demo, evidence files, a board excerpt, a TRACK sample, a decisions list, a scribe digest. |
 | [`assets/`](assets/) | The banner and architecture diagram. |

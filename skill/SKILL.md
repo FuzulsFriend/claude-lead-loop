@@ -208,7 +208,14 @@ The new session reads the handoff and the board, invokes this skill, re-creates 
 
 ## Improving this skill
 
-This skill is meant to get better with use. When the loop stalls, wastes time, or the human has to correct how it runs, add a dated line to `references/FIELD-NOTES.md` (what happened, what you changed) and update the skill text or scripts in the same turn. Generalize the lesson; do not add a narrow rule for one incident.
+This skill gets better from real work through a lessons log, `references/LESSONS.md` (next to this file; create it from the template below if it is missing). A lesson is the loop stalling or wasting time, or the human deciding or correcting how it runs.
+
+- **Log it the same turn.** Add ONE line under `## Pending`: `- <YYYY-MM-DD HH:MM> [<first 8 chars of the session id>] <what happened> -> <the rule change>`. Quote the user's words when they gave them. Generalize; no rule for one incident only.
+- **Fold at 3.** When Pending reaches 3 lines (from any session), the next thing you do is fold them into this skill: edit the text (and scripts, with their tests), add a dated line to `references/CHANGELOG.md`, and move the 3 lines under `## Folded` with the date. Then carry on.
+- **Fold before a compaction or a handover, even with 1 or 2 lines.** Before the context is compacted or work passes to a successor session, fold every Pending line this session logged.
+- A change the user asks for directly is made at once, not queued.
+
+Template for `references/LESSONS.md`: a header line, `## Pending`, `## Folded`.
 
 The same goes for every skill the program uses, not only this one: when something that happened shows a skill is wrong or missing a step, tell the human the change in a line or two, get one quick fresh read (a cheap read-only agent checking the edit against the skill's existing text for contradictions and anchors; the lead's own read is enough for a one-line fix), then make the edit and log it.
 
