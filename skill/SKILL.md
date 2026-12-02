@@ -227,6 +227,7 @@ The same goes for every skill the program uses, not only this one: when somethin
 - Keeping state only in the conversation.
 - One long lead conversation that carries every transcript for days.
 - Letting a builder push, merge, or touch production.
+- Gating a push, merge or apply on `check | tail -1 && ...`: tail exits 0, so a FAIL goes through. Capture the check to a file, test its exit code, then act. No whole-tree `git checkout -- .` in a cleanup step: it reverts fresh edits.
 - Pinging the human for each item instead of one batched list.
 
 ## Known limitations of the scripts (fix them when no verify is running)
